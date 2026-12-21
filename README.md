@@ -1,6 +1,6 @@
 ![Logo](./public/FFFFFF-1.png)
 # 🚀 Slooze - Transforming Supply Chain Technology
-**Updated as of July 2026**
+**Updated as of December 2026**
 ## 🏢 About Us
 We are **Slooze**, an early-stage startup on a mission to **redefine supply chain technology**.  
 Our **team of five** brings over **45 years** of combined experience in **entrepreneurship & technology**, and we are backed by **advisors with 90+ years** of expertise across various supply chain sectors.  
@@ -19,18 +19,19 @@ If you're ready to be a part of our **startup journey**, checkout our challenges
 📩 **careers@slooze.xyz**  
 A few of them are,
 **Engineering:** 
-1) [Back-End]  (https://github.com/slooze-careers/back-end-challenge)    [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
+1) [Back-End](https://github.com/slooze-careers/back-end-challenge)    [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
 2) [Full Stack](https://github.com/slooze-careers/fullstack-challenge)   [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
-3) [Front-End] (https://github.com/slooze-careers/front-end-challenge)   [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
+3) [Front-End](https://github.com/slooze-careers/front-end-challenge)   [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
 
 **Data, Analytics, ML & AI:**
 1) [Data Engineering](https://github.com/slooze-careers/data-engineering-challenge) [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
-2) [Data Science]    (https://github.com/slooze-careers/data-science-analytics)     [open-positions: 0️⃣ full-time, 1️⃣ Intern ]
-3) [AI Engineer]     (https://github.com/slooze-careers/software-engineering-AI)    [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
+2) [Data Analytics](https://github.com/slooze-careers/data-science-analytics)     [open-positions: 0️⃣ full-time, 0️⃣ Intern ]
+3) [Data Scientist](https://github.com/slooze-careers/data-scientist.git) [open-positions: 1️⃣ full-time, 1️⃣ Intern ] **[📢 Expedited Hiring]**
+4) [AI Engineer](https://github.com/slooze-careers/software-engineering-AI)    [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
 
 **Business development:**
-1) [Customer Success] (https://github.com/slooze-careers/customer-success) [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
-2) [Business Development Associate](https://github.com/slooze-careers/business-development) [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
+1) [Customer Success](https://github.com/slooze-careers/customer-success) [open-positions: 1️⃣ full-time, 1️⃣ Intern ] **[📢 Expedited Hiring]**
+2) [Business Development Associate](https://github.com/slooze-careers/business-development) [open-positions: 0️⃣ full-time, 1️⃣ Intern ]
 
 If you don't find a potential opportunity here, forward us your resume and pitch on how you can contribute towards Slooze's journey
 
@@ -64,4 +65,3 @@ Let’s chat and find out!
 #WeWorkTogether #WeGrowTogether #WeShareTogether  
 
 📍 **Coimbatore, Tamil Nadu, India**  
-📍 **Open to Remote**  
