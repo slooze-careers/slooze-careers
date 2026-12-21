@@ -29,7 +29,8 @@ A few of them are,
 3) [AI Engineer]     (https://github.com/slooze-careers/software-engineering-AI)    [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
 
 **Business development:**
-1) [Business Development Associate](https://github.com/slooze-careers/business-development) [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
+1) [Customer Success] (https://github.com/slooze-careers/customer-success) [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
+2) [Business Development Associate](https://github.com/slooze-careers/business-development) [open-positions: 1️⃣ full-time, 1️⃣ Intern ]
 
 If you don't find a potential opportunity here, forward us your resume and pitch on how you can contribute towards Slooze's journey
 
